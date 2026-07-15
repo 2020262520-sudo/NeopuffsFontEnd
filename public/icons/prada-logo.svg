@@ -1,0 +1,37 @@
+<svg width="480" height="160" viewBox="0 0 420 180" xmlns="http://www.w3.org/2000/svg" aria-labelledby="title" role="img">
+  <title id="title">Yooz</title>
+  
+  <text 
+    x="210" 
+    y="115" 
+    font-family="Arial Black, Impact, sans-serif" 
+    font-size="105" 
+    font-weight="900" 
+    fill="#FFFFFF" 
+    text-anchor="middle" 
+    dominant-baseline="middle" 
+    letter-spacing="-5px"
+    paint-order="stroke"
+    stroke="#0A2540" 
+    stroke-width="12">
+    Yooz
+  </text>
+
+  <text 
+    x="210" 
+    y="115" 
+    font-family="Arial Black, Impact, sans-serif" 
+    font-size="105" 
+    font-weight="900" 
+    fill="#E0F8FF" 
+    text-anchor="middle" 
+    dominant-baseline="middle" 
+    letter-spacing="-5px"
+    opacity="0.85">
+    Yooz
+  </text>
+
+  <!-- 冰晶装饰（可保留或删除） -->
+  <path d="M35 58 L50 40 L70 55 L57 75 Z" fill="#B3F0FF" opacity="0.8"/>
+  <path d="M350 55 L370 38 L390 55 L375 75 Z" fill="#B3F0FF" opacity="0.8"/>
+</svg>
